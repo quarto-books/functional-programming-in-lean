@@ -1,0 +1,39 @@
+## Indexing Without Evidence {#indexing-without-evidence}
+
+In cases where it's not practical to prove that an indexing operation is in bounds, there are other alternatives. Adding a question mark results in an `Option`, where the result is `some` if the index is in bounds, and `none` otherwise. For example:
+
+```lean
+def thirdOption (xs : List α) : Option α := xs[2]?
+```
+
+```lean
+#eval thirdOption woodlandCritters
+```
+
+::: {.callout-note title="Output" collapse="false"}
+```text
+some "snail"
+```
+:::
+
+```lean
+#eval thirdOption ["only", "two"]
+```
+
+::: {.callout-note title="Output" collapse="false"}
+```text
+none
+```
+:::
+
+There is also a version that crashes the program when the index is out of bounds, rather than returning an `Option`:
+
+```lean
+#eval woodlandCritters[1]!
+```
+
+::: {.callout-note title="Output" collapse="false"}
+```text
+"deer"
+```
+:::

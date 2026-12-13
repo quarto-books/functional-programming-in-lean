@@ -9,3 +9,15 @@ A typical application has a core set of easily testable functions written withou
 - Logging is encoded by pairing the return value with the log
 
 Writing each monad by hand is tedious, however, involving boilerplate definitions of the various type classes. Each of these components can also be extracted to a definition that modifies some other monad to add an additional effect. Such a definition is called a *monad transformer*. A concrete monad can be build from a collection of monad transformers, which enables much more code re-use.
+
+{{< include monad-transformers/_io-reader.qmd >}}
+
+{{< include monad-transformers/_a-monad-construction-kit.qmd >}}
+
+{{< include monad-transformers/_monad-transformer-order.qmd >}}
+
+{{< include monad-transformers/_more-do-features.qmd >}}
+
+{{< include monad-transformers/_monad-transformer-conveniences.qmd >}}
+
+{{< include monad-transformers/_monad-transformer-summary.qmd >}}

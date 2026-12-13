@@ -7,3 +7,21 @@ Since the 1970s, however, programming has changed. Today, compilers are typicall
 Languages as varied as Python, Haskell, and JavaScript offer a read-eval-print-loop (REPL), also known as an interactive toplevel or a browser console, in which expressions or statements can be entered. The language then computes and displays the result of the user's input. Lean, on the other hand, integrates these features into the interaction with the editor, providing commands that cause the text editor to display feedback integrated into the program text itself. This chapter provides a short introduction to interacting with Lean in an editor, while [Hello, World!](hello-world.qmd#hello-world) describes how to use Lean traditionally from the command line in batch mode.
 
 It is best if you read this book with Lean open in your editor, following along and typing in each example. Please play with the examples, and see what happens!
+
+{{< include getting-to-know/_evaluating.qmd >}}
+
+{{< include getting-to-know/_getting-to-know-types.qmd >}}
+
+{{< include getting-to-know/_functions-and-definitions.qmd >}}
+
+{{< include getting-to-know/_structures.qmd >}}
+
+{{< include getting-to-know/_datatypes-and-patterns.qmd >}}
+
+{{< include getting-to-know/_polymorphism.qmd >}}
+
+{{< include getting-to-know/_chars-strings-slices.qmd >}}
+
+{{< include getting-to-know/_getting-to-know-conveniences.qmd >}}
+
+{{< include getting-to-know/_getting-to-know-summary.qmd >}}

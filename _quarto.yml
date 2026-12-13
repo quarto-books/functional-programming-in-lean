@@ -8,81 +8,16 @@ book:
     - index.qmd
     - introduction.qmd
     - acknowledgments.qmd
-    - part: getting-to-know.qmd
-      chapters:
-        - getting-to-know/evaluating.qmd
-        - getting-to-know/getting-to-know-types.qmd
-        - getting-to-know/functions-and-definitions.qmd
-        - getting-to-know/structures.qmd
-        - getting-to-know/datatypes-and-patterns.qmd
-        - getting-to-know/polymorphism.qmd
-        - getting-to-know/chars-strings-slices.qmd
-        - getting-to-know/getting-to-know-conveniences.qmd
-        - getting-to-know/getting-to-know-summary.qmd
-    - part: hello-world.qmd
-      chapters:
-        - hello-world/running-a-program.qmd
-        - hello-world/step-by-step.qmd
-        - hello-world/starting-a-project.qmd
-        - hello-world/example-cat.qmd
-        - hello-world/hello-world-conveniences.qmd
-        - hello-world/hello-world-summary.qmd
+    - getting-to-know.qmd
+    - hello-world.qmd
     - props-proofs-indexing.qmd
-    - part: type-classes.qmd
-      chapters:
-        - type-classes/positive-numbers.qmd
-        - type-classes/tc-polymorphism.qmd
-        - type-classes/out-params.qmd
-        - type-classes/arrays-and-indexing.qmd
-        - type-classes/standard-classes.qmd
-        - type-classes/coercions.qmd
-        - type-classes/type-class-conveniences.qmd
-        - type-classes/type-classes-summary.qmd
-    - part: monads.qmd
-      chapters:
-        - monads/monad-api-examples.qmd
-        - monads/monad-type-class.qmd
-        - monads/monads-arithmetic-example.qmd
-        - monads/monad-do-notation.qmd
-        - monads/io-monad.qmd
-        - monads/monads-conveniences.qmd
-        - monads/monads-summary.qmd
-    - part: functors-applicative-functors-and-monads.qmd
-      chapters:
-        - functors-applicative-functors-and-monads/structure-inheritance.qmd
-        - functors-applicative-functors-and-monads/applicative.qmd
-        - functors-applicative-functors-and-monads/applicative-laws.qmd
-        - functors-applicative-functors-and-monads/alternative.qmd
-        - functors-applicative-functors-and-monads/universe-levels.qmd
-        - functors-applicative-functors-and-monads/complete-definitions.qmd
-        - functors-applicative-functors-and-monads/structure-applicative-monad-summary.qmd
-    - part: monad-transformers.qmd
-      chapters:
-        - monad-transformers/io-reader.qmd
-        - monad-transformers/a-monad-construction-kit.qmd
-        - monad-transformers/monad-transformer-order.qmd
-        - monad-transformers/more-do-features.qmd
-        - monad-transformers/monad-transformer-conveniences.qmd
-        - monad-transformers/monad-transformer-summary.qmd
-    - part: dependent-types.qmd
-      chapters:
-        - dependent-types/indexed-families.qmd
-        - dependent-types/universe-pattern.qmd
-        - dependent-types/typed-queries.qmd
-        - dependent-types/indices-parameters-universe-levels.qmd
-        - dependent-types/dependent-type-pitfalls.qmd
-        - dependent-types/dependent-types-summary.qmd
+    - type-classes.qmd
+    - monads.qmd
+    - functors-applicative-functors-and-monads.qmd
+    - monad-transformers.qmd
+    - dependent-types.qmd
     - tactics-induction-proofs.qmd
-    - part: programming-proving-and-performance.qmd
-      chapters:
-        - programming-proving-and-performance/tail-recursion.qmd
-        - programming-proving-and-performance/proving-tail-rec-equiv.qmd
-        - programming-proving-and-performance/array-termination.qmd
-        - programming-proving-and-performance/more-inequalities.qmd
-        - programming-proving-and-performance/fin.qmd
-        - programming-proving-and-performance/insertion-sort-mutation.qmd
-        - programming-proving-and-performance/runtime-special-types.qmd
-        - programming-proving-and-performance/programs-proofs-summary.qmd
+    - programming-proving-and-performance.qmd
     - next-steps.qmd
 
 format:

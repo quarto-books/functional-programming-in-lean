@@ -9,3 +9,19 @@ Rewriting programs to make them faster often results in code that is more diffic
 Combining proofs and programming allows programs to be both safe and efficient. Proofs allow elision of run-time bounds checks, they render many tests unnecessary, and they provide an extremely high level of confidence in a program without introducing any runtime performance overhead. However, proving theorems about programs can be time consuming and expensive, so other tools are often more economical.
 
 Interactive theorem proving is a deep topic. This chapter provides only a taste, oriented towards the proofs that come up in practice while programming in Lean. Most interesting theorems are not closely related to programming. Please refer to [Next Steps](next-steps.qmd#next-steps) for a list of resources for learning more. Just as when learning programming, however, there's no substitute for hands-on experience when learning to write proofs—it's time to get started!
+
+{{< include programming-proving-and-performance/_tail-recursion.qmd >}}
+
+{{< include programming-proving-and-performance/_proving-tail-rec-equiv.qmd >}}
+
+{{< include programming-proving-and-performance/_array-termination.qmd >}}
+
+{{< include programming-proving-and-performance/_more-inequalities.qmd >}}
+
+{{< include programming-proving-and-performance/_fin.qmd >}}
+
+{{< include programming-proving-and-performance/_insertion-sort-mutation.qmd >}}
+
+{{< include programming-proving-and-performance/_runtime-special-types.qmd >}}
+
+{{< include programming-proving-and-performance/_programs-proofs-summary.qmd >}}

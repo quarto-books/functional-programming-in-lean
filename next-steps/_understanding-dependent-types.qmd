@@ -1,0 +1,3 @@
+## Understanding Dependent Types {#Functional-Programming-in-Lean--Next-Steps--Understanding-Dependent-Types}
+
+[*The Little Typer*](https://thelittletyper.com/) is a book for programmers who haven't formally studied logic or the theory of programming languages, but who want to build an understanding of the core ideas of dependent type theory. While all of the above resources aim to be as practical as possible, *The Little Typer* presents an approach to dependent type theory where the very basics are built up from scratch, using only concepts from programming. Disclaimer: the author of *Functional Programming in Lean* is also an author of *The Little Typer*.

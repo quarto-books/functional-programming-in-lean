@@ -11,3 +11,19 @@ Lean implements overloading using a mechanism called **type classes**, pioneered
 The terms *class* and *instance* can be confusing for those who are used to object-oriented languages, because they are not closely related to classes and instances in object-oriented languages. However, they do share common roots: in everyday language, the term “class” refers to a group that shares some common attributes. While classes in object-oriented programming certainly describe groups of objects with common attributes, the term additionally refers to a specific mechanism in a programming language for describing such a group. Type classes are also a means of describing types that share common attributes (namely, implementations of certain operations), but they don't really have anything else in common with classes as found in object-oriented programming.
 
 A Lean type class is much more analogous to a Java or C# *interface*. Both type classes and interfaces describe a conceptually related set of operations that are implemented for a type or collection of types. Similarly, an instance of a type class is akin to the code in a Java or C# class that is prescribed by the implemented interfaces, rather than an instance of a Java or C# class. Unlike Java or C#'s interfaces, types can be given instances for type classes that the author of the type does not have access to. In this way, they are very similar to Rust traits.
+
+{{< include type-classes/_positive-numbers.qmd >}}
+
+{{< include type-classes/_tc-polymorphism.qmd >}}
+
+{{< include type-classes/_out-params.qmd >}}
+
+{{< include type-classes/_arrays-and-indexing.qmd >}}
+
+{{< include type-classes/_standard-classes.qmd >}}
+
+{{< include type-classes/_coercions.qmd >}}
+
+{{< include type-classes/_type-class-conveniences.qmd >}}
+
+{{< include type-classes/_type-classes-summary.qmd >}}
